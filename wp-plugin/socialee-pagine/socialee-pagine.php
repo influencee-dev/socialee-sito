@@ -3,7 +3,7 @@
  * Plugin Name:       Socialee Pagine
  * Description:       Le pagine di socialee.it in HTML5 senza Elementor (stessi testi e stesso aspetto di oggi), con intestazione, piè di pagina e CSS del sito. Le serve Socialee Core con lo stesso URL.
  * Version:           1.0.0
- * Author:            Influencee SRL (Socialee)
+ * Author:            Partidea S.r.l. (Socialee)
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Requires Plugins:  socialee-core

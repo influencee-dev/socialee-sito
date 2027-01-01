@@ -3,7 +3,7 @@
  * Plugin Name:       Socialee Core
  * Description:       Il sito socialee.it senza Elementor: serve le pagine del plugin Socialee Pagine con lo stesso URL e un HTML5 pulito, mette intestazione e piè di pagina di Socialee su tutto il sito, dà a Claude un accesso con chiave propria (MCP e caricamento dei plugin Socialee). SEO, cookie banner, pixel e moduli restano dei plugin di oggi (Rank Math, iubenda, tandem-forms).
  * Version:           1.0.1
- * Author:            Influencee SRL (Socialee)
+ * Author:            Partidea S.r.l. (Socialee)
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Text Domain:       socialee-core

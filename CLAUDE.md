@@ -1,6 +1,6 @@
 # socialee.it senza Elementor — istruzioni per Claude
 
-Sito WordPress **socialee.it** (agenzia creativa di Influencee SRL). Stesso schema di influencee.it
+Sito WordPress **socialee.it** (agenzia creativa di Partidea S.r.l.). Stesso schema di influencee.it
 (`influencee-dev/Landing-Page-evento-30-giugno`), in versione snella.
 
 ## Come funziona
