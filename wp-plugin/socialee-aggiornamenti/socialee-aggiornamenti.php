@@ -3,7 +3,7 @@
  * Plugin Name:       Socialee Aggiornamenti
  * Description:       Aggiorna da solo i plugin Socialee dal repository GitHub del sito: ogni ora controlla le versioni pubblicate, scarica gli zip, ne verifica l'impronta, installa, svuota la cache e controlla che il sito risponda; se non risponde rimette la versione precedente. Nessuna chiave da gestire.
  * Version:           1.0.2
- * Author:            Influencee SRL (Socialee)
+ * Author:            Partidea S.r.l. (Socialee)
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Text Domain:       socialee-aggiornamenti
